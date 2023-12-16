@@ -1,4 +1,4 @@
-Screencast Link: Recording-20231215_080141.webm
+Screencast Link: [Recording-20231215_080141.webm](https://mygcuedu6961-my.sharepoint.com/:v:/g/personal/emalucci_my_gcu_edu/EZsSkFNAnKBMtFM6hJ3LzHcB9JOxFkI3cuwQh-YGMYeLjg?e=DGDKo8&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 Retail Store Program
 
