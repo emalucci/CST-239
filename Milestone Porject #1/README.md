@@ -1,3 +1,5 @@
+Screencast Link: Recording-20231215_080141.webm
+
 Retail Store Program
 
 This is a Java Store Front that simulates a basic shopping experience for one user. The program lets the user manage inventory, add items to a cart, and check out. 
