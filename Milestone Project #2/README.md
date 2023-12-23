@@ -1,3 +1,7 @@
+Screencast:
+https://screenpal.com/watch/c0l0FqVHrIM
+
+
 This folder will hold all the relevant files for Milestone Project #2
 This Project is a runable program that allows the User to check inventory
 Add Items to a Cart, then review the inventory again. After the User has
