@@ -6,4 +6,4 @@ Activity Screencast
 4) Activity # 4 https://screenpal.com/watch/cZVqqLVJTgq
 5) Activity # 5 https://screenpal.com/watch/cZVtbgVJJ7M
 6) Activity # 6
-6) Activity # 5
+6) Activity # 7
