@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"test","c":"StoreFrontTest","l":"setUp()"},{"p":"test","c":"StoreFrontTest","l":"StoreFrontTest()","u":"%3Cinit%3E()"},{"p":"test","c":"StoreFrontTest","l":"testCancelPurchase()"},{"p":"test","c":"StoreFrontTest","l":"testPurchaseProduct()"},{"p":"test","c":"StoreFrontTest","l":"testSortProductsByNameAscending()"}];updateSearchResults();
