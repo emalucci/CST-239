@@ -1,0 +1,51 @@
+[ 
+{
+  "name" : "Elder Sword",
+  "description" : "A legendary sword.",
+  "price" : 80.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}, {
+  "name" : "Giant's Bow",
+  "description" : "A long-range bow.",
+  "price" : 90.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}, {
+  "name" : "Chest Plate",
+  "description" : "A heavy armor plate.",
+  "price" : 100.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}, {
+  "name" : "Common Helmet",
+  "description" : "Head protection.",
+  "price" : 110.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}, {
+  "name" : "Health Potion",
+  "description" : "Restores health.       ",
+  "price" : 120.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}, {
+  "name" : "Self-Revive",
+  "description" : "Revives fallen player.",
+  "price" : 130.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+}
+][ {
+  "name" : "Magic Wand",
+  "description" : "It's Magical.      ",
+  "price" : 8000.0,
+  "quantity" : 20,
+  "quantityPurchased" : 0
+} ][ {
+  "name" : "Cross-Bow",
+  "description" : "Short Range Bow.  ",
+  "price" : 3000.0,
+  "quantity" : 10,
+  "quantityPurchased" : 0
+} ]

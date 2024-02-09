@@ -1,0 +1,15 @@
+[ 
+{
+  "name" : "TestProduct",
+  "description" : "Description  ",
+  "price" : 10.0,
+  "quantity" : 4,
+  "quantityPurchased" : 0
+}, {
+  "name" : "TestProduct2",
+  "description" : "Description2  ",
+  "price" : 10.0,
+  "quantity" : 4,
+  "quantityPurchased" : 0
+}
+]
