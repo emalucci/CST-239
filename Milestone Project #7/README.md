@@ -1,4 +1,4 @@
-Screencast: 
+Screencast: https://screenpal.com/watch/cZn6DGVdwkC
 
 This folder will hold all the relevant files for Milestone Project #7
 This Project is a runable program that allows the User to check inventory Add Items to a Cart, 
